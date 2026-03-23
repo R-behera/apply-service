@@ -1,0 +1,134 @@
+# ============================================================
+#  APPLICANT PROFILE — Fill this in ONCE, never touch again
+#  This file is the single source of truth for all applications
+# ============================================================
+
+# ── Identity ─────────────────────────────────────────────────
+first_name: Rajendra
+last_name: Behera
+preferred_name: Raj
+email: Rajendrakumarbehera109@gmail.com          # UPDATE
+phone: "+1-551-229-8270"            # UPDATE
+address:
+  street: "1 river ct apt 2511"      # UPDATE
+  city: Jersey City
+  state: NJ
+  zip: "07310"                       # UPDATE
+  country: United States
+
+# ── Online Presence ───────────────────────────────────────────
+linkedin: www.linkedin.com/in/rajbehera     # UPDATE
+github: https://github.com/R-Behera            # UPDATE
+portfolio: ""                                      # UPDATE if you have one
+
+# ── Work Authorization ────────────────────────────────────────
+authorized_to_work_in_us: "No"
+requires_sponsorship: "No"
+visa_status: "F1 OPT"                   # UPDATE: OPT / H1B / GC / Citizen etc.
+
+# ── Job Preferences ──────────────────────────────────────────
+current_company: Saayam Org
+current_title: AI/ML Engineer
+years_of_experience: 7
+open_to_relocation: "No"
+work_preference: ["Remote", "Hybrid", "On-site" ]           # Remote / Hybrid / On-site
+desired_salary_min: 140000
+desired_salary_max: 175000
+available_start_date: "5 days after offer"
+
+# ── Education ────────────────────────────────────────────────
+education:
+  - degree: "Master of Science"
+    field: "Artificial Intelligence"
+    school: "Yeshiva University"
+    city: "New York, NY"
+    graduation_year: 2023
+    gpa: "3.8"
+    gpa_scale: "4.0"
+  - degree: "Bachelor of Technology"
+    field: "Aerospace Engineering"
+    school: "Jain University"
+    city: "Bangalore, India"
+    graduation_year: 2017
+    gpa: "4.0"
+    gpa_scale: "4.0"
+
+# ── Work History (most recent first) ─────────────────────────
+experience:
+  - title: "AI/ML Engineer"
+    company: "Saayam Org"
+    start_month: "Jan"
+    start_year: 2024
+    end_month: "Present"
+    end_year: ""
+    city: "New York, NY"
+    description: >
+      Built production LLM pipelines and RAG systems. Deployed AI agents
+      across enterprise workflows using LangChain, LlamaIndex, and OpenAI APIs.
+
+  - title: "Senior Data Scientist / ML Engineer"
+    company: "Defenseeye Corp"
+    start_month: "Jun"
+    start_year: 2021
+    end_month: "Dec"
+    end_year: 2023
+    city: "New York, NY"
+    description: >
+      Developed computer vision and NLP models for defense intelligence.
+      Built MLOps pipelines on AWS SageMaker; reduced inference latency 40%.
+
+  - title: "Data Scientist / ML Engineer"
+    company: "Airbus / Genser Aerospace"
+    start_month: "Jul"
+    start_year: 2017
+    end_month: "May"
+    end_year: 2021
+    city: "Bangalore, India"
+    description: >
+      Built predictive maintenance ML models for aircraft systems.
+      Processed terabyte-scale telemetry data using PySpark and AWS.
+
+# ── Skills (used in open-ended text fields) ──────────────────
+skills_summary: >
+  7 years of production AI/ML engineering across defense, aerospace, fintech,
+  and enterprise AI. Deep expertise in LLMs, RAG pipelines, LangChain,
+  LlamaIndex, RAGAS, fine-tuning (LoRA/PEFT), and LangGraph. Strong MLOps
+  background: Docker, Kubernetes, CI/CD, AWS SageMaker, GCP Vertex AI,
+  Azure ML. Python, SQL, PyTorch, HuggingFace, FastAPI, Spark.
+
+# ── Standard Screening Answers ───────────────────────────────
+screening_answers:
+  why_this_company: >
+    I am drawn to this company because of its focus on building real,
+    production-grade AI systems that deliver measurable business impact.
+    My 7 years of experience shipping ML systems at scale across defense,
+    aerospace, and fintech maps directly to the kind of work this team does.
+
+  greatest_strength: >
+    My ability to take AI from research to production. I have consistently
+    closed the gap between prototype and deployed system, owning the full
+    stack from data pipelines and model training to cloud deployment and
+    monitoring in real environments.
+
+  why_leaving_current_role: >
+    I am looking for a larger scope and a team where AI is core to the
+    mission rather than a supporting function.
+
+  how_heard_about_role: "LinkedIn"
+  willing_to_background_check: "Yes"
+  willing_to_drug_test: "Yes"
+  gender: "Male"                     # UPDATE or set to "Prefer not to say"
+  race_ethnicity: "Asian"            # UPDATE or set to "Prefer not to say"
+  veteran_status: "I am not a veteran"
+  disability_status: "No, I do not have a disability"
+  diversity_statement: >
+    I believe diverse perspectives make better engineering. I have worked
+    in multicultural teams across three continents and actively mentor
+    junior engineers from underrepresented backgrounds.
+
+# ── Account Creation (used by Workday, iCIMS, etc.) ──────────
+account_password: "Raj@Apply2026!"   # UPDATE — used for new ATS accounts
+security_answer: "Jersey City"       # Generic answer for security questions
+
+# ── References ───────────────────────────────────────────────
+references_available: "Yes, available upon request"

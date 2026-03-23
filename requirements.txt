@@ -1,0 +1,14 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+pyyaml==6.0.1
+python-dotenv==1.0.1
+
+# Browser-use AI agent + Playwright
+browser-use==0.1.40
+playwright==1.44.0
+
+# LangChain + Anthropic
+langchain-anthropic==0.1.15
+langchain==0.2.5
+anthropic==0.26.1
